@@ -28,10 +28,16 @@ public class Ejercicio2examenDiciembre {
         }
         System.out.println("Espacios: " + espacios);
         //6.Buscar una letra
-        System.out.print("Le")
-
-
-
-
+        System.out.print("Letra que deseas buscar:");
+        String letraBuscada = sc.nextLine();
+        int apariciones = 0;
+        if (letraBuscada.length() == 0) {
+            for (int i = 0; i < letraBuscada.length(); i++) {
+                if (frase.charAt(i) == letraBuscada.charAt(i)) {
+                    apariciones++;
+                }
+            }
+        }
+        System.out.println("Apariciones: " + apariciones);
     }
 }
