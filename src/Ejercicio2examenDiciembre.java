@@ -9,7 +9,7 @@ public class Ejercicio2examenDiciembre {
             frase = sc.nextLine();
         } while (frase.length() < 10);
         //2.Mostrar en mayusculas
-        System.out.println("Mayusculas:"+ frase);
+        System.out.println("Mayusculas:" + frase);
         //3.Contar vocales
         int vocales = 0;
         for (int i = 0; i < frase.length(); i++) {
