@@ -7,7 +7,31 @@ public class Ejercicio2examenDiciembre {
         do {
             System.out.print("Introduces una frase:");
             frase = sc.nextLine();
-
+        } while (frase.length() < 10);
+        //2.Mostrar en mayusculas
+        System.out.println("Mayusculas:"+ frase);
+        //3.Contar vocales
+        int vocales = 0;
+        for (int i = 0; i < frase.length(); i++) {
+            char letra = frase.charAt(i);
+            if (letra == 'a' || letra == 'e' || letra == 'i' || letra == 'o' || letra == 'u') {
+                vocales++;
+            }
         }
+        System.out.println("Vocales: " + vocales);
+        // 4. Contar espacios
+        int espacios = 0;
+        for (int i = 0; i < frase.length(); i++) {
+            if (frase.charAt(i) == ' ') {
+                espacios++;
+            }
+        }
+        System.out.println("Espacios: " + espacios);
+        //6.Buscar una letra
+        System.out.print("Le")
+
+
+
+
     }
 }
