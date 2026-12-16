@@ -29,7 +29,37 @@ public class Ejercicio1examenDiciembre {
         int menor = numeros[0];
         int suma = 0;
         for (int i = 0; i < numeros.length; i++) {
-            
+            if (numeros[i] % 2 == 0) {
+                pares++;
+            } else {
+                impares++;
+            }
+            if (numeros[i] > mayor) {
+                mayor = numeros[i];
+            }
+            if (numeros[i] < menor) {
+                menor = numeros[i];
+            }
+            suma += numeros[i];
+        }
+        System.out.println("Pares: " + pares);
+        System.out.println("Impares: " + impares);
+        System.out.println("Mayor: " + mayor);
+        System.out.println("Menor: " + menor);
+        //6.Calcular la media
+        double media = (double) suma / numeros.length;
+        System.out.printf(java.util.Locale.US,
+                "Media: %.2f%n", media);
+        // 7. Contar números superiores a la media
+        int superiores = 0;
+        for (int i = 0; i < numeros.length; i++) {
+            if (numeros[i] > media) {
+                superiores++;
+            }
+        }
+
+
+
 
             }
 
