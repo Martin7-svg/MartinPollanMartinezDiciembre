@@ -13,7 +13,7 @@ public class Ejercicio1examenDiciembre {
         //2.Crear y rellenar el array
         int[] numeros = new int[cantidad];
         for (int i = 0; i < numeros.length; i++) {
-            numeros[i] = random.nextInt(100) + 1;
+            numeros[i] = ranndom.nextInt(100) + 1;
         }
         // 3. Mostrar los números
         System.out.print("Números: ");
@@ -57,17 +57,6 @@ public class Ejercicio1examenDiciembre {
                 superiores++;
             }
         }
-
-
-
-
-            }
-
-
-
-        }
-
-
-
+        System.out.println("Numeros superiores a la media: " + superiores);
     }
 }
