@@ -21,8 +21,20 @@ public class Ejercicio3examenDiciembre {
             }
         }
         if (!encontrado) {
-            System.out.println("El producto no existe")
-
+            System.out.println("El producto no existe");
         }
+        //4.Buscar el producto mas caro y sumar precios
+        double mayor = precios[0];
+        int posicion = 0;
+        double sume = 0;
+        for (int i = 0; i < productos.length; i++) {
+            suma += precios[i];
+            if (precios[i] > mayor) {
+                mayor = precios[i];
+                posicion = i;
+            }
+        }
+        System.out.println("Producto mas caro: " + productos[posicion]);
+        System.out.println("Suma de precios:" + )
     }
 }
