@@ -48,8 +48,6 @@ public class Ejercicio1examenDiciembre {
         System.out.println("Menor: " + menor);
         //6.Calcular la media
         double media = (double) suma / numeros.length;
-        System.out.printf(java.util.Locale.US,
-                "Media: %.2f%n", media);
         // 7. Contar números superiores a la media
         int superiores = 0;
         for (int i = 0; i < numeros.length; i++) {
