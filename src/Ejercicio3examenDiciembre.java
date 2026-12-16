@@ -7,6 +7,22 @@ public class Ejercicio3examenDiciembre {
                 "Teclado", "Raton", "Monitor", "Impresora", "Altavoces" };
         double[] precios = {
                 25.5, 15.0, 180.0, 95.0, 40.0 };
+        //2.Mostrar todos los productos y precios
+        System.out.println("LISTADO DE PRODUCTOS");
+        for (int i = 0; i < productos.length; i++) {
+        }
+        //3.Buscar un producto
+        System.out.print("\nIntroduce un producto:");
+        String buscado = sc.nextLine();
+        boolean encontrado = false;
+        for (int i = 0; i < productos.length; i++) {
+            if (productos[i].equals(buscado)) {
+                encontrado = true;
+            }
+        }
+        if (!encontrado) {
+            System.out.println("El producto no existe")
+
         }
     }
 }
